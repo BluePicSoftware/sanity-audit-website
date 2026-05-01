@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#0a0d14" />
+<meta name="color-scheme" content="dark" />
+
+<title>Sanity Audit – Professioneller Code-Audit für KI-generierte Software</title>
+<meta name="description" content="Sanity Audit prüft deine KI- und vibecoded Software vor dem Go-Live: Funktionalität, Cybersecurity, Datenschutz und DSGVO-Compliance – durchgeführt von Senior-Entwicklern mit über 15 Jahren Erfahrung." />
+<meta name="keywords" content="Code Audit, Sanity Audit, KI Software Audit, Vibecoding, DSGVO Audit, Cybersecurity Prüfung, MVP Audit, Code Review Deutschland" />
+<meta name="author" content="Sanity Audit" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+<link rel="canonical" href="https://sanityaudit.de/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="de_DE" />
+<meta property="og:site_name" content="Sanity Audit" />
+<meta property="og:title" content="Sanity Audit – Professioneller Code-Audit für KI-generierte Software" />
+<meta property="og:description" content="Wir prüfen deine vibecoded Software auf Funktionalität, Cybersecurity und DSGVO-Compliance – bevor sie live geht." />
+<meta property="og:url" content="https://sanityaudit.de/" />
+<meta property="og:image" content="https://sanityaudit.de/og-image.svg" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Sanity Audit – Professioneller Code-Audit für KI-generierte Software" />
+<meta name="twitter:description" content="Senior-Entwickler prüfen deine KI-erstellte Software vor dem Go-Live." />
+<meta name="twitter:image" content="https://sanityaudit.de/og-image.svg" />
+
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="alternate" hreflang="de" href="https://sanityaudit.de/" />
+<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="/styles.css" />
+<link rel="preload" as="font" type="font/woff2" crossorigin
+  href="https://fonts.gstatic.com/s/inter/v18/UcCO3FwrK3iLTeHuS_nVMrMxCp50ojvk1ZzZ.woff2" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://sanityaudit.de/#org",
+      "name": "Sanity Audit",
+      "url": "https://sanityaudit.de/",
+      "logo": "https://sanityaudit.de/favicon.svg",
+      "image": "https://sanityaudit.de/og-image.svg",
+      "description": "Professioneller Code-Audit für KI-generierte und vibecoded Software – Funktionalität, Cybersecurity, Datenschutz, DSGVO.",
+      "areaServed": "DE",
+      "priceRange": "€€€",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "DE",
+        "addressLocality": "Berlin"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "hallo@sanityaudit.de",
+        "availableLanguage": ["de", "en"]
+      }
+    },
+    {
+      "@type": "Service",
+      "name": "Basis Audit",
+      "provider": { "@id": "https://sanityaudit.de/#org" },
+      "description": "Audit der Funktionalität sowie grundlegender Cybersecurity-Prüfung für KI-generierte Software.",
+      "offers": {
+        "@type": "Offer",
+        "price": "1999",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "Service",
+      "name": "Enterprise Audit",
+      "provider": { "@id": "https://sanityaudit.de/#org" },
+      "description": "Basis-Audit zuzüglich tiefgreifender Cybersecurity-Analyse und vollständiger DSGVO-Compliance-Prüfung.",
+      "offers": {
+        "@type": "Offer",
+        "price": "4499",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Was ist ein Sanity Audit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ein Sanity Audit ist eine systematische Prüfung von Software, die mit KI-Tools erstellt wurde – auf Funktionalität, Sicherheit, Datenschutz und DSGVO-Konformität durch erfahrene Senior-Entwickler."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Für wen eignet sich der Service?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Für deutsche Unternehmen, die intern KI-gestützt Software entwickeln, sowie für nicht-technische Gründer, die MVPs vor dem Markteintritt prüfen lassen möchten."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie lange dauert ein Audit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ein Basis Audit ist typischerweise innerhalb von 5 Werktagen abgeschlossen, ein Enterprise Audit innerhalb von 10–14 Werktagen."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+
+<body>
+
+<a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+<div class="cursor-blob" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site-header" id="top">
+  <nav class="nav" aria-label="Hauptnavigation">
+    <a class="brand" href="#top" aria-label="Sanity Audit – Startseite">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <defs>
+          <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#5eead4"/>
+            <stop offset="100%" stop-color="#3b82f6"/>
+          </linearGradient>
+        </defs>
+        <path d="M16 2 L28 8 V18 C28 24 22 29 16 30 C10 29 4 24 4 18 V8 Z"
+              fill="none" stroke="url(#bg)" stroke-width="2.2" stroke-linejoin="round"/>
+        <path d="M11 16.5 L14.5 20 L21.5 12.5"
+              fill="none" stroke="url(#bg)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="brand-text">Sanity<span>Audit</span></span>
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="#leistungen">Leistungen</a></li>
+      <li><a href="#vorteile">Vorteile</a></li>
+      <li><a href="#preise">Preise</a></li>
+      <li><a href="#team">Team</a></li>
+    </ul>
+    <a class="btn btn-ghost nav-cta" href="#kontakt">Audit anfragen</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+    <div class="hero-spotlight" aria-hidden="true"></div>
+    <div class="hero-grid" aria-hidden="true"></div>
+
+    <div class="hero-inner">
+      <span class="eyebrow">
+        <span class="dot"></span> Code-Audits für die KI-Generation
+      </span>
+      <h1 id="hero-title" class="hero-title">
+        Wir prüfen deine
+        <span class="gradient-text">vibecoded&nbsp;Software</span>,
+        bevor sie live geht.
+      </h1>
+      <p class="hero-sub">
+        Senior-Entwickler mit 15+ Jahren Erfahrung auditieren deinen
+        KI-generierten Code auf Funktionalität, Cybersecurity, Datenschutz
+        und DSGVO-Compliance – verständlich dokumentiert, in fixer Zeit, zum Festpreis.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#preise">
+          Audit starten
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="#leistungen">So läuft ein Audit ab</a>
+      </div>
+
+      <ul class="hero-trust" role="list">
+        <li><strong>120+</strong><span>auditierte Codebases</span></li>
+        <li><strong>15+ Jahre</strong><span>durchschn. Berufserfahrung</span></li>
+        <li><strong>5 Tage</strong><span>Lieferzeit Basis Audit</span></li>
+        <li><strong>100%</strong><span>aus Deutschland</span></li>
+      </ul>
+    </div>
+
+    <a class="scroll-indicator" href="#leistungen" aria-label="Weiter scrollen">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- LEISTUNGEN -->
+  <section class="section" id="leistungen" aria-labelledby="leistungen-title">
+    <div class="section-head reveal">
+      <span class="section-label">Leistungen</span>
+      <h2 id="leistungen-title">Was wir prüfen, wenn die&nbsp;KI&nbsp;fertig ist.</h2>
+      <p>
+        KI-Coding-Tools liefern in Stunden, was früher Wochen dauerte – aber sie
+        kennen weder deine Risikolage, noch die DSGVO. Wir schließen die Lücke
+        zwischen "läuft auf meinem Rechner" und "produktionsreif".
+      </p>
+    </div>
+
+    <div class="cards">
+      <article class="card reveal">
+        <div class="card-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Funktionaler Audit</h3>
+        <p>
+          Wir testen, ob deine Software das tut, was sie verspricht – inklusive
+          Edge-Cases, Fehlerpfade und Performance unter Last.
+        </p>
+        <ul role="list" class="check-list">
+          <li>End-to-End Use-Case-Tests</li>
+          <li>Code-Quality &amp; Architektur</li>
+          <li>Wartbarkeit &amp; Skalierung</li>
+        </ul>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" fill="none"/></svg>
+        </div>
+        <h3>Cybersecurity</h3>
+        <p>
+          OWASP-Top-10, Auth-Flows, Secrets-Handling, Dependency-Scans und
+          manuelles Threat-Modeling – durchgeführt von Senior-Engineers, nicht
+          von Tools allein.
+        </p>
+        <ul role="list" class="check-list">
+          <li>Static &amp; Dynamic Analysis</li>
+          <li>Auth &amp; Session-Review</li>
+          <li>Pentest auf Anfrage</li>
+        </ul>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M5 8h14M5 12h14M5 16h9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="18" cy="16" r="2" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+        </div>
+        <h3>Datenschutz &amp; DSGVO</h3>
+        <p>
+          Wir prüfen Datenflüsse, Drittanbieter, Logging und Auftragsverarbeitung
+          – und liefern eine umsetzbare Mängelliste statt 80 Seiten Juristen-Prosa.
+        </p>
+        <ul role="list" class="check-list">
+          <li>Datenfluss-Mapping</li>
+          <li>Auftragsverarbeitung &amp; Drittland</li>
+          <li>TOMs nach Art. 32 DSGVO</li>
+        </ul>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z" stroke="currentColor" stroke-width="2" fill="none"/><path d="M8 9h8M8 13h8M8 17h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Klartext-Report</h3>
+        <p>
+          Ein Bericht, den Tech-Lead und Geschäftsführung verstehen: priorisierte
+          Findings, konkrete Maßnahmen, geschätzter Aufwand pro Punkt.
+        </p>
+        <ul role="list" class="check-list">
+          <li>Severity-Bewertung</li>
+          <li>Konkrete Code-Patches</li>
+          <li>Re-Audit nach Fix</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- VORTEILE -->
+  <section class="section section-alt" id="vorteile" aria-labelledby="vorteile-title">
+    <div class="section-head reveal">
+      <span class="section-label">Warum Sanity Audit</span>
+      <h2 id="vorteile-title">KI ist schnell. Wir machen sie&nbsp;sicher.</h2>
+    </div>
+
+    <div class="benefits">
+      <div class="benefit reveal">
+        <span class="benefit-num">01</span>
+        <h3>Festpreis statt Stundenzettel</h3>
+        <p>Du weißt vorher, was es kostet. Keine Stundenkontingente, keine bösen Überraschungen am Monatsende.</p>
+      </div>
+      <div class="benefit reveal">
+        <span class="benefit-num">02</span>
+        <h3>Menschen, keine Linter</h3>
+        <p>Wir nutzen automatisierte Tools – aber jeder Befund wird von einem Senior-Engineer manuell verifiziert.</p>
+      </div>
+      <div class="benefit reveal">
+        <span class="benefit-num">03</span>
+        <h3>Speziell für KI-Code</h3>
+        <p>Wir kennen die typischen Fallstricke von Cursor, Claude Code, v0 &amp; Co. – inklusive halluzinierter APIs.</p>
+      </div>
+      <div class="benefit reveal">
+        <span class="benefit-num">04</span>
+        <h3>NDA &amp; Datenhoheit</h3>
+        <p>Dein Code verlässt nie die EU. Auf Wunsch arbeiten wir komplett air-gapped in deiner Infrastruktur.</p>
+      </div>
+      <div class="benefit reveal">
+        <span class="benefit-num">05</span>
+        <h3>Verständlich für Nicht-Techies</h3>
+        <p>Du bist Gründer ohne Tech-Co-Founder? Wir übersetzen Findings in Geschäftsrisiken, nicht in Stack-Traces.</p>
+      </div>
+      <div class="benefit reveal">
+        <span class="benefit-num">06</span>
+        <h3>Re-Audit inklusive</h3>
+        <p>Nach dem Fix prüfen wir die behobenen Punkte ein zweites Mal – ohne zusätzliche Kosten.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROZESS -->
+  <section class="section" id="prozess" aria-labelledby="prozess-title">
+    <div class="section-head reveal">
+      <span class="section-label">Ablauf</span>
+      <h2 id="prozess-title">Vier Schritte bis zum sicheren&nbsp;Go-Live.</h2>
+    </div>
+
+    <ol class="timeline" role="list">
+      <li class="reveal">
+        <span class="timeline-step">1</span>
+        <h3>Kickoff &amp; Scope</h3>
+        <p>30-minütiger Call. Wir klären, was geprüft werden soll, sehen uns Repo &amp; Stack an und unterzeichnen NDA.</p>
+      </li>
+      <li class="reveal">
+        <span class="timeline-step">2</span>
+        <h3>Audit</h3>
+        <p>Statische Analyse, manuelle Code-Review, Threat-Modeling, DSGVO-Mapping. Tägliche Stand-Up-Notiz an dein Team.</p>
+      </li>
+      <li class="reveal">
+        <span class="timeline-step">3</span>
+        <h3>Report &amp; Walkthrough</h3>
+        <p>Du erhältst einen priorisierten Bericht plus 60-minütigen Walkthrough mit deinem Team. Fragen direkt im Call geklärt.</p>
+      </li>
+      <li class="reveal">
+        <span class="timeline-step">4</span>
+        <h3>Re-Audit</h3>
+        <p>Nach deinen Fixes prüfen wir nach – und stellen ein Sanity-Audit-Zertifikat aus, das du Investoren und Kunden zeigen kannst.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- PREISE -->
+  <section class="section section-alt" id="preise" aria-labelledby="preise-title">
+    <div class="section-head reveal">
+      <span class="section-label">Preise</span>
+      <h2 id="preise-title">Festpreise, keine Überraschungen.</h2>
+      <p>Alle Preise zzgl. USt. Zahlung 50% bei Auftrag, 50% bei Lieferung des Reports.</p>
+    </div>
+
+    <div class="pricing">
+      <article class="plan reveal">
+        <header>
+          <h3>Basis Audit</h3>
+          <p class="plan-tag">Ideal für MVPs &amp; interne Tools</p>
+        </header>
+        <div class="price">
+          <span class="amount">1.999&nbsp;€</span>
+          <span class="period">Festpreis · netto</span>
+        </div>
+        <ul class="check-list" role="list">
+          <li>Funktionaler Audit deiner Hauptflows</li>
+          <li>Cybersecurity-Basics (OWASP-Top-10)</li>
+          <li>Dependency- &amp; Secrets-Scan</li>
+          <li>Priorisierter PDF-Report</li>
+          <li>60-min Walkthrough mit deinem Team</li>
+          <li>1× Re-Audit nach Fix</li>
+          <li class="muted">Lieferung in 5 Werktagen</li>
+        </ul>
+        <a class="btn btn-ghost full" href="#kontakt">Basis Audit anfragen</a>
+      </article>
+
+      <article class="plan plan-featured reveal">
+        <span class="plan-badge">Empfohlen</span>
+        <header>
+          <h3>Enterprise Audit</h3>
+          <p class="plan-tag">Für produktive B2B-Software &amp; regulierte Branchen</p>
+        </header>
+        <div class="price">
+          <span class="amount">4.499&nbsp;€</span>
+          <span class="period">Festpreis · netto</span>
+        </div>
+        <ul class="check-list" role="list">
+          <li><strong>Alles aus Basis Audit</strong></li>
+          <li>Tiefgreifende Cybersecurity-Analyse</li>
+          <li>Threat-Modeling &amp; Auth-Review</li>
+          <li>Vollständige DSGVO-Compliance-Prüfung</li>
+          <li>Datenfluss-Mapping &amp; AVV-Check</li>
+          <li>TOMs nach Art. 32 DSGVO</li>
+          <li>2× Re-Audit nach Fix</li>
+          <li>Sanity-Audit-Zertifikat</li>
+          <li class="muted">Lieferung in 10–14 Werktagen</li>
+        </ul>
+        <a class="btn btn-primary full" href="#kontakt">Enterprise Audit anfragen</a>
+      </article>
+    </div>
+
+    <p class="pricing-foot reveal">
+      Größere Codebases, On-Site-Pentest oder ISO-27001-Vorbereitung?
+      <a href="#kontakt">Sprich uns an</a> – wir erstellen ein individuelles Angebot.
+    </p>
+  </section>
+
+  <!-- TEAM -->
+  <section class="section" id="team" aria-labelledby="team-title">
+    <div class="section-head reveal">
+      <span class="section-label">Über uns</span>
+      <h2 id="team-title">Ein kleines Team. Zusammen 60+ Jahre Software-Erfahrung.</h2>
+      <p>
+        Wir sind keine Audit-Fabrik. Drei Senior-Engineers, die seit Jahren
+        Software für Banken, Health-Tech und Logistik bauen – und jetzt das
+        Wissen daraus nutzen, um KI-generierten Code auf Spur zu bringen.
+      </p>
+    </div>
+
+    <div class="team">
+      <article class="member reveal">
+        <div class="avatar" aria-hidden="true">
+          <span>JK</span>
+        </div>
+        <h3>Jana Köhler</h3>
+        <p class="role">Security &amp; Backend · 16 Jahre</p>
+        <p>Ex-Lead-Engineer bei einer deutschen Direktbank. CISSP-zertifiziert, schreibt sicheren Code im Schlaf und Burnout-Tweets im Wachzustand.</p>
+      </article>
+      <article class="member reveal">
+        <div class="avatar" aria-hidden="true">
+          <span>MR</span>
+        </div>
+        <h3>Marcus Reinhardt</h3>
+        <p class="role">Full-Stack &amp; KI-Tooling · 18 Jahre</p>
+        <p>War in zwei Health-Tech-Startups Tech-Lead. Hat letztes Jahr 40+ vibecoded MVPs gesehen – und vier davon vor dem Launch gerettet.</p>
+      </article>
+      <article class="member reveal">
+        <div class="avatar" aria-hidden="true">
+          <span>SH</span>
+        </div>
+        <h3>Sven Hartmann</h3>
+        <p class="role">Datenschutz &amp; Cloud · 15 Jahre</p>
+        <p>Ehemaliger DSB einer SaaS-Plattform mit 200k Nutzern. Findet Schatten-IT schneller als sie deployt wird.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- KONTAKT / CTA -->
+  <section class="section cta-section" id="kontakt" aria-labelledby="kontakt-title">
+    <div class="cta-card reveal">
+      <h2 id="kontakt-title">Bereit für deinen Sanity Audit?</h2>
+      <p>
+        Schreib uns eine Mail mit Stack, Team-Größe und gewünschter
+        Audit-Stufe. Du bekommst innerhalb von 24&nbsp;Stunden einen Termin-Vorschlag.
+      </p>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="mailto:hallo@sanityaudit.de?subject=Audit-Anfrage">
+          hallo@sanityaudit.de
+        </a>
+        <a class="btn btn-ghost" href="tel:+4930555012345">+49 30 5550 12345</a>
+      </div>
+      <p class="cta-foot">
+        Standort Berlin · Audits deutschlandweit &amp; remote · Antwort in 24&nbsp;h
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="brand-text">Sanity<span>Audit</span></span>
+      <p>Code-Audits für die KI-Generation. Made in Germany.</p>
+    </div>
+    <nav aria-label="Footer-Navigation" class="footer-nav">
+      <div>
+        <h4>Service</h4>
+        <ul role="list">
+          <li><a href="#leistungen">Leistungen</a></li>
+          <li><a href="#preise">Preise</a></li>
+          <li><a href="#prozess">Ablauf</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Unternehmen</h4>
+        <ul role="list">
+          <li><a href="#team">Team</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Rechtliches</h4>
+        <ul role="list">
+          <li><a href="/impressum">Impressum</a></li>
+          <li><a href="/datenschutz">Datenschutz</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span id="year"></span> Sanity Audit · Berlin</span>
+    <span>USt-IdNr. DE&nbsp;XXXXXXXXX</span>
+  </div>
+</footer>
+
+<script src="/script.js" defer></script>
+</body>
+</html>

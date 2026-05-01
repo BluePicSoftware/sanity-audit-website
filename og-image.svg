@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0d14"/>
+      <stop offset="100%" stop-color="#0f131c"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="55%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="20%" cy="20%" r="40%">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#5eead4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="85%" cy="90%" r="50%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow1)"/>
+  <rect width="1200" height="630" fill="url(#glow2)"/>
+
+  <g opacity="0.18" stroke="#ffffff" stroke-width="1">
+    <path d="M0 120 H1200 M0 240 H1200 M0 360 H1200 M0 480 H1200"/>
+    <path d="M120 0 V630 M240 0 V630 M360 0 V630 M480 0 V630 M600 0 V630 M720 0 V630 M840 0 V630 M960 0 V630 M1080 0 V630"/>
+  </g>
+
+  <g transform="translate(96 110)">
+    <path d="M40 0 L80 18 V52 C80 72 60 88 40 92 C20 88 0 72 0 52 V18 Z"
+          fill="none" stroke="url(#brand)" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M22 50 L36 64 L62 36"
+          fill="none" stroke="url(#brand)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <text x="200" y="178" font-family="Inter, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#e7ecf3" letter-spacing="-1">
+    Sanity<tspan fill="url(#brand)" font-weight="800">Audit</tspan>
+  </text>
+
+  <text x="96" y="320" font-family="Inter, Helvetica, Arial, sans-serif" font-size="76" font-weight="800" fill="#e7ecf3" letter-spacing="-2">
+    Wir prüfen deine
+  </text>
+  <text x="96" y="408" font-family="Inter, Helvetica, Arial, sans-serif" font-size="76" font-weight="800" fill="url(#brand)" letter-spacing="-2">
+    vibecoded Software.
+  </text>
+
+  <text x="96" y="486" font-family="Inter, Helvetica, Arial, sans-serif" font-size="28" fill="#9aa3b2">
+    Funktionalität · Cybersecurity · Datenschutz · DSGVO
+  </text>
+
+  <g transform="translate(96 540)" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#9aa3b2">
+    <text>Senior-Engineers · 15+ Jahre · Festpreis ab 1.999&#160;€</text>
+  </g>
+</svg>
